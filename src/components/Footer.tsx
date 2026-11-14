@@ -131,7 +131,7 @@ export default function Footer() {
             <div className="flex items-center gap-6">
               {/* Social Links */}
               <div className="flex items-center gap-3">
-                <motion.a
+                {/* <motion.a
                   href="https://github.com/savoirlabs"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -139,11 +139,11 @@ export default function Footer() {
                   whileTap={{ scale: 0.95 }}
                   className="w-9 h-9 rounded-lg bg-white border border-[#E2E8F0] flex items-center justify-center text-[#4A5568] hover:text-teal-primary hover:border-teal-primary transition-colors"
                   aria-label="GitHub"
-                >
-                  <Github className="w-4 h-4" />
-                </motion.a>
+                > */}
+                  {/* <Github className="w-4 h-4" /> */}
+                {/* </motion.a> */}
                 <motion.a
-                  href="https://linkedin.com/company/savoirlabs"
+                  href="https://www.linkedin.com/company/144961928"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.1, y: -2 }}
@@ -153,7 +153,7 @@ export default function Footer() {
                 >
                   <Linkedin className="w-4 h-4" />
                 </motion.a>
-                <motion.a
+                {/* <motion.a
                   href="https://twitter.com/savoirlabs"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -163,7 +163,7 @@ export default function Footer() {
                   aria-label="Twitter"
                 >
                   <Twitter className="w-4 h-4" />
-                </motion.a>
+                </motion.a> */}
               </div>
 
               {/* Back to Top */}
