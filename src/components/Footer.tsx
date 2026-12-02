@@ -22,7 +22,7 @@ export default function Footer() {
   const company = [
     { name: "Our Work", href: "/#projects" },
     { name: "Process", href: "/#process" },
-    { name: "Team", href: "/#team" },
+    // { name: "Team", href: "/#team" },
     { name: "Blog", href: "/blog" },
     { name: "FAQ", href: "/faq" },
   ];

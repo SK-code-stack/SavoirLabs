@@ -10,7 +10,7 @@ const Process = dynamic(() => import("@/components/Process"));
 const CaseStudies = dynamic(() => import("@/components/CaseStudies"));
 const WhyUs = dynamic(() => import("@/components/WhyUs"));
 const Testimonials = dynamic(() => import("@/components/Testimonials"));
-const Team = dynamic(() => import("@/components/Team"));
+// const Team = dynamic(() => import("@/components/Team"));
 const BlogPreview = dynamic(() => import("@/components/BlogPreview"));
 const Contact = dynamic(() => import("@/components/Contact"));
 
@@ -33,7 +33,7 @@ export default function Home() {
 
       <Testimonials />
 
-      <Team />
+      {/* <Team /> */}
 
       <BlogPreview />
 
