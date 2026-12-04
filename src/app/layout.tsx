@@ -66,6 +66,9 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full antialiased">
       <head>
+
+        {/* Chat bot script from chattai */}
+        <script src="https://chattiai.mskhan.me/widget.js" data-key-id="17" data-api-url="https://chattiai.mskhan.me" async></script>
         {/* Google Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-XJ4DV9Z4Y2"
